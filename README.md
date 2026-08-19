@@ -129,3 +129,6 @@ Verify the Java REST service is running and accessible from the machine.
 Debugging:
 
 Add logs to both Java and OTX to trace issues.
+
+
+Test
